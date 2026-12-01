@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+# real grower reports are not published; see reports/README.md
+reports/private/

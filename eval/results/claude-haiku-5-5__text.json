@@ -1,0 +1,92 @@
+{
+  "micro": {
+    "recall": 0.9769,
+    "precision": 1.0,
+    "analyte_acc": 1.0,
+    "pool_acc": 0.9685,
+    "unit_value_acc": 1.0,
+    "fully_correct_recall": 0.9769,
+    "auto_accept_precision": 1.0,
+    "auto_accept_rate": 0.9921,
+    "input_tokens": 25474,
+    "output_tokens": 30526,
+    "seconds": 104.4
+  },
+  "per_report": {
+    "agri2000_italy_2022_A6": {
+      "n_gt": 22,
+      "n_pred": 22,
+      "n_matched": 22,
+      "recall": 1.0,
+      "precision": 1.0,
+      "analyte_acc": 1.0,
+      "pool_acc": 1.0,
+      "unit_value_acc": 1.0,
+      "fully_correct_recall": 1.0,
+      "auto_accept_rate": 1.0,
+      "auto_accept_precision": 1.0,
+      "provenance_verified": 1.0,
+      "n_lab_targets": 0,
+      "n_advice": 0,
+      "misses": [],
+      "false_positives": [],
+      "field_errors": [],
+      "input_tokens": 6024,
+      "output_tokens": 4161,
+      "seconds": 16.3
+    },
+    "eurofins_2024_N4_A6": {
+      "n_gt": 93,
+      "n_pred": 90,
+      "n_matched": 90,
+      "recall": 0.9677,
+      "precision": 1.0,
+      "analyte_acc": 1.0,
+      "pool_acc": 1.0,
+      "unit_value_acc": 1.0,
+      "fully_correct_recall": 0.9677,
+      "auto_accept_rate": 0.9889,
+      "auto_accept_precision": 1.0,
+      "provenance_verified": 1.0,
+      "n_lab_targets": 44,
+      "n_advice": 49,
+      "misses": [
+        "p5 Organic matter (organic matter balance figure, current value) = 2,6 %",
+        "p4 P-supplying capacity = 15 ",
+        "p6 Plant available water in the sampled layer = 17 mm"
+      ],
+      "false_positives": [],
+      "field_errors": [],
+      "input_tokens": 13062,
+      "output_tokens": 20127,
+      "seconds": 63.7
+    },
+    "pennstate_sample_tree_fruit": {
+      "n_gt": 15,
+      "n_pred": 15,
+      "n_matched": 15,
+      "recall": 1.0,
+      "precision": 1.0,
+      "analyte_acc": 1.0,
+      "pool_acc": 0.7333,
+      "unit_value_acc": 1.0,
+      "fully_correct_recall": 1.0,
+      "auto_accept_rate": 1.0,
+      "auto_accept_precision": 1.0,
+      "provenance_verified": 1.0,
+      "n_lab_targets": 4,
+      "n_advice": 10,
+      "misses": [],
+      "false_positives": [],
+      "field_errors": [
+        "p1 Acidity: want acidity/exchangeable/cmol+/kg, got acidity/not_applicable/cmol+/kg",
+        "p1 K: want K/exchangeable/cmol+/kg, got K/available/cmol+/kg",
+        "p1 Mg: want Mg/exchangeable/cmol+/kg, got Mg/available/cmol+/kg",
+        "p1 Ca: want Ca/exchangeable/cmol+/kg, got Ca/available/cmol+/kg"
+      ],
+      "input_tokens": 6388,
+      "output_tokens": 6238,
+      "seconds": 24.4
+    }
+  }
+}

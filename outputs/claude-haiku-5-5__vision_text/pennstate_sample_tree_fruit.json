@@ -1,0 +1,628 @@
+{
+  "schema_version": "0.1.0",
+  "source": {
+    "file_name": "PennState-sample-tree-fruit.pdf",
+    "sha256": "6aab5fc589065b281bd13f8704d9526e21ef9fcbed5c5aff24e91046ea1e7745",
+    "media_type": "application/pdf",
+    "pages": 2,
+    "has_text_layer": true
+  },
+  "meta": {
+    "lab_name": "Agricultural Analytical Services Laboratory, The Pennsylvania State University",
+    "lab_country": "US",
+    "report_language": "en",
+    "sample_id": "S01-19627",
+    "sampling_date": "",
+    "report_date": "06/11/2014",
+    "sampling_depth": "",
+    "crop": "Apples-Maintain"
+  },
+  "measurements": [
+    {
+      "id": "m001",
+      "analyte": "ph",
+      "pool": "not_applicable",
+      "label": "Soil pH",
+      "label_en": "Soil pH",
+      "method": "1:1 soil:water",
+      "is_derived": false,
+      "value_raw": "7.0",
+      "qualifier": null,
+      "value": 7.0,
+      "unit_raw": "",
+      "value_normalized": 7.0,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 1,
+        "quote": "Soil pH: 7.0",
+        "bbox": [
+          0.1912,
+          0.2768,
+          0.2116,
+          0.2895
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m002",
+      "analyte": "P",
+      "pool": "available",
+      "label": "Phosphate (P2O5)",
+      "label_en": "Phosphate (P2O5) soil nutrient level",
+      "method": null,
+      "is_derived": false,
+      "value_raw": "160",
+      "qualifier": null,
+      "value": 160.0,
+      "unit_raw": "lb P2O5/A",
+      "value_normalized": 78.26223,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Phosphate (P2O5): 160 lb P2O5/A",
+        "bbox": [
+          0.1912,
+          0.2958,
+          0.2157,
+          0.3084
+        ],
+        "verified": true
+      },
+      "flags": [
+        "converted_from_oxide:P2O5",
+        "area_based"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m003",
+      "analyte": "K",
+      "pool": "available",
+      "label": "Potash (K2O)",
+      "label_en": "Potash (K2O) soil nutrient level",
+      "method": null,
+      "is_derived": false,
+      "value_raw": "240",
+      "qualifier": null,
+      "value": 240.0,
+      "unit_raw": "lb K2O/A",
+      "value_normalized": 223.30022,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Potash (K2O): 240 lb K2O/A",
+        "bbox": [
+          0.1912,
+          0.3147,
+          0.2157,
+          0.3274
+        ],
+        "verified": true
+      },
+      "flags": [
+        "converted_from_oxide:K2O",
+        "area_based"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m004",
+      "analyte": "Mg",
+      "pool": "available",
+      "label": "Magnesium (MgO)",
+      "label_en": "Magnesium (MgO) soil nutrient level",
+      "method": null,
+      "is_derived": false,
+      "value_raw": "332",
+      "qualifier": null,
+      "value": 332.0,
+      "unit_raw": "lb MgO/A",
+      "value_normalized": 224.389687,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Magnesium (MgO): 332 lb MgO/A",
+        "bbox": [
+          0.1912,
+          0.3336,
+          0.2157,
+          0.3463
+        ],
+        "verified": true
+      },
+      "flags": [
+        "converted_from_oxide:MgO",
+        "area_based"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m005",
+      "analyte": "Ca",
+      "pool": "available",
+      "label": "Calcium (CaO)",
+      "label_en": "Calcium (CaO) soil nutrient level",
+      "method": null,
+      "is_derived": false,
+      "value_raw": "4448",
+      "qualifier": null,
+      "value": 4448.0,
+      "unit_raw": "lb CaO/A",
+      "value_normalized": 3563.16601,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Calcium (CaO): 4448 lb CaO/A",
+        "bbox": [
+          0.1912,
+          0.3526,
+          0.2239,
+          0.3652
+        ],
+        "verified": true
+      },
+      "flags": [
+        "converted_from_oxide:CaO",
+        "area_based"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m006",
+      "analyte": "ph",
+      "pool": "not_applicable",
+      "label": "pH",
+      "label_en": "Soil pH (lab results table)",
+      "method": "1:1 soil:water",
+      "is_derived": false,
+      "value_raw": "7.0",
+      "qualifier": null,
+      "value": 7.0,
+      "unit_raw": "",
+      "value_normalized": 7.0,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 1,
+        "quote": "pH: 7.0",
+        "bbox": [
+          0.1912,
+          0.2768,
+          0.2116,
+          0.2895
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m007",
+      "analyte": "P",
+      "pool": "available",
+      "label": "P lb/A",
+      "label_en": "Phosphorus (lab results table)",
+      "method": "Mehlich 3 (ICP)",
+      "is_derived": false,
+      "value_raw": "70",
+      "qualifier": null,
+      "value": 70.0,
+      "unit_raw": "lb/A",
+      "value_normalized": 78.4595,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "P lb/A: 70 lb/A",
+        "bbox": [
+          0.0825,
+          0.8829,
+          0.099,
+          0.8955
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m008",
+      "analyte": "acidity",
+      "pool": "not_applicable",
+      "label": "Acidity",
+      "label_en": "Exchangeable acidity",
+      "method": "Mehlich Buffer pH",
+      "is_derived": false,
+      "value_raw": "0.0",
+      "qualifier": null,
+      "value": 0.0,
+      "unit_raw": "meq/100g",
+      "value_normalized": 0.0,
+      "unit_normalized": "cmol+/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Acidity: 0.0 meq/100g",
+        "bbox": [
+          0.1524,
+          0.8829,
+          0.1728,
+          0.8955
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m009",
+      "analyte": "K",
+      "pool": "exchangeable",
+      "label": "K",
+      "label_en": "Exchangeable potassium",
+      "method": "Mehlich 3 (ICP)",
+      "is_derived": false,
+      "value_raw": "0.3",
+      "qualifier": null,
+      "value": 0.3,
+      "unit_raw": "meq/100g",
+      "value_normalized": 0.3,
+      "unit_normalized": "cmol+/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "K: 0.3 meq/100g",
+        "bbox": [
+          0.2128,
+          0.8829,
+          0.2333,
+          0.8955
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m010",
+      "analyte": "Mg",
+      "pool": "exchangeable",
+      "label": "Mg",
+      "label_en": "Exchangeable magnesium",
+      "method": "Mehlich 3 (ICP)",
+      "is_derived": false,
+      "value_raw": "0.8",
+      "qualifier": null,
+      "value": 0.8,
+      "unit_raw": "meq/100g",
+      "value_normalized": 0.8,
+      "unit_normalized": "cmol+/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Mg: 0.8 meq/100g",
+        "bbox": [
+          0.2717,
+          0.8829,
+          0.2921,
+          0.8955
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m011",
+      "analyte": "Ca",
+      "pool": "exchangeable",
+      "label": "Ca",
+      "label_en": "Exchangeable calcium",
+      "method": "Mehlich 3 (ICP)",
+      "is_derived": false,
+      "value_raw": "8.0",
+      "qualifier": null,
+      "value": 8.0,
+      "unit_raw": "meq/100g",
+      "value_normalized": 8.0,
+      "unit_normalized": "cmol+/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Ca: 8.0 meq/100g",
+        "bbox": [
+          0.3321,
+          0.8829,
+          0.3525,
+          0.8955
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m012",
+      "analyte": "cec",
+      "pool": "not_applicable",
+      "label": "CEC",
+      "label_en": "Cation exchange capacity (summation of cations)",
+      "method": "Summation of Cations",
+      "is_derived": false,
+      "value_raw": "9.1",
+      "qualifier": null,
+      "value": 9.1,
+      "unit_raw": "meq/100g",
+      "value_normalized": 9.1,
+      "unit_normalized": "cmol+/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "CEC: 9.1 meq/100g",
+        "bbox": [
+          0.3942,
+          0.8829,
+          0.4147,
+          0.8955
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m013",
+      "analyte": "sat_K",
+      "pool": "not_applicable",
+      "label": "% Saturation of the CEC K",
+      "label_en": "K saturation of CEC",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "2.8",
+      "qualifier": null,
+      "value": 2.8,
+      "unit_raw": "%",
+      "value_normalized": 2.8,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "% Saturation of the CEC K: 2.8 %",
+        "bbox": [
+          0.4546,
+          0.8829,
+          0.475,
+          0.8955
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m014",
+      "analyte": "sat_Mg",
+      "pool": "not_applicable",
+      "label": "% Saturation of the CEC Mg",
+      "label_en": "Mg saturation of CEC",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "9.2",
+      "qualifier": null,
+      "value": 9.2,
+      "unit_raw": "%",
+      "value_normalized": 9.2,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "% Saturation of the CEC Mg: 9.2 %",
+        "bbox": [
+          0.5168,
+          0.8829,
+          0.5372,
+          0.8955
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m015",
+      "analyte": "sat_Ca",
+      "pool": "not_applicable",
+      "label": "% Saturation of the CEC Ca",
+      "label_en": "Ca saturation of CEC",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "88.0",
+      "qualifier": null,
+      "value": 88.0,
+      "unit_raw": "%",
+      "value_normalized": 88.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "% Saturation of the CEC Ca: 88.0 %",
+        "bbox": [
+          0.5747,
+          0.8829,
+          0.6034,
+          0.8955
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    }
+  ],
+  "lab_targets": [
+    {
+      "measurement_id": "m001",
+      "analyte": "ph",
+      "label": "Soil nutrient levels bar chart",
+      "target_text": "",
+      "rating": "Exceeds Crop Needs",
+      "page": 1
+    },
+    {
+      "measurement_id": "m002",
+      "analyte": "P",
+      "label": "Phosphate (P2O5)",
+      "target_text": "",
+      "rating": "Deficient",
+      "page": 1
+    },
+    {
+      "measurement_id": "m003",
+      "analyte": "K",
+      "label": "Potash (K2O)",
+      "target_text": "",
+      "rating": "Deficient",
+      "page": 1
+    },
+    {
+      "measurement_id": "m004",
+      "analyte": "Mg",
+      "label": "Magnesium (MgO)",
+      "target_text": "",
+      "rating": "Optimum",
+      "page": 1
+    },
+    {
+      "measurement_id": "m005",
+      "analyte": "Ca",
+      "label": "Calcium (CaO)",
+      "target_text": "",
+      "rating": "Exceeds Crop Needs",
+      "page": 1
+    },
+    {
+      "measurement_id": null,
+      "analyte": "sat_K",
+      "label": "Saturation thresholds",
+      "target_text": "K above about 5% saturation",
+      "rating": "",
+      "page": 2
+    },
+    {
+      "measurement_id": null,
+      "analyte": "sat_Mg",
+      "label": "Saturation thresholds",
+      "target_text": "Mg above 15% saturation",
+      "rating": "",
+      "page": 2
+    },
+    {
+      "measurement_id": null,
+      "analyte": "sat_Ca",
+      "label": "Saturation thresholds",
+      "target_text": "Ca above 80% saturation",
+      "rating": "",
+      "page": 2
+    },
+    {
+      "measurement_id": null,
+      "analyte": "P",
+      "label": "Very high P level",
+      "target_text": "above about 310 lbs P2O5/acre or 140 lbs P/acre",
+      "rating": "Very high",
+      "page": 2
+    }
+  ],
+  "advice": [
+    {
+      "kind": "lime",
+      "nutrient": "Limestone",
+      "crop": "Apples-Maintain",
+      "amount": "NONE",
+      "unit": "",
+      "text": "Limestone: NONE",
+      "page": 1
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Magnesium (Mg)",
+      "crop": "Apples-Maintain",
+      "amount": "NONE",
+      "unit": "",
+      "text": "Magnesium (Mg): NONE",
+      "page": 1
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Phosphate (P2O5)",
+      "crop": "Apples-Maintain",
+      "amount": "100",
+      "unit": "lb/A",
+      "text": "Phosphate (P2O5): 100 lb/A",
+      "page": 1
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Potash (K2O)",
+      "crop": "Apples-Maintain",
+      "amount": "80",
+      "unit": "lb/A",
+      "text": "Potash (K2O): 80 lb/A",
+      "page": 1
+    },
+    {
+      "kind": "management",
+      "nutrient": "N",
+      "crop": "Apples",
+      "amount": "0.02",
+      "unit": "lb actual N per tree per year of tree age",
+      "text": "Nitrogen should be applied based on leaf analysis and shoot growth. In absence of current leaf analysis, shoot growth on bearing trees should be 12 to 18 inches. Another guideline is 0.02 lb actual N per tree per year of tree age; do not exceed 0.30 lb actual N per tree per year. Reduce N rate if terminal growth excessive, fruit color inadequate or major renovative pruning performed.",
+      "page": 1
+    },
+    {
+      "kind": "management",
+      "nutrient": "",
+      "crop": "",
+      "amount": "",
+      "unit": "",
+      "text": "Lime and fertilizer may be applied anytime; apply N four to six weeks before bloom. Manganese, zinc, copper may be dormant sprays; boron sprays during bloom, petal fall or after harvest while leaves active.",
+      "page": 2
+    },
+    {
+      "kind": "management",
+      "nutrient": "",
+      "crop": "",
+      "amount": "",
+      "unit": "",
+      "text": "For pre-plant situations pH should be adjusted to 18 inches: sample at 8-12 inch and 12-18 inch depths.",
+      "page": 2
+    },
+    {
+      "kind": "management",
+      "nutrient": "",
+      "crop": "",
+      "amount": "",
+      "unit": "",
+      "text": "Take soil and leaf analysis from the same block in the same year for best picture of orchard nutritional status; contact county Extension for leaf analysis method and timing.",
+      "page": 2
+    },
+    {
+      "kind": "interpretation",
+      "nutrient": "",
+      "crop": "",
+      "amount": "",
+      "unit": "",
+      "text": "Soil nutrient levels exceeding crop needs can be as bad as deficient levels; high levels may cause economic loss, crop, animal or environmental problems. Very high P may cause deficiencies of iron and zinc. High K, Mg or Ca can cause serious nutrient imbalances. Use best management practices to avoid increasing nutrient levels that exceed crop needs.",
+      "page": 2
+    }
+  ],
+  "warnings": [],
+  "run": {
+    "model": "claude-haiku-5-5",
+    "method": "vision+text",
+    "prompt_version": "v1",
+    "input_tokens": 14503,
+    "output_tokens": 3004,
+    "seconds": 15.1
+  }
+}

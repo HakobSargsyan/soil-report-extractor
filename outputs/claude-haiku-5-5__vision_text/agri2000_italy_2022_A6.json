@@ -1,0 +1,649 @@
+{
+  "schema_version": "0.1.0",
+  "source": {
+    "file_name": "agri2000_italy_2022_A6.pdf",
+    "sha256": "014fec4bdd823ace7f0ba6c953b598dfb090997ee90e162ba36a6775e1f08358",
+    "media_type": "application/pdf",
+    "pages": 1,
+    "has_text_layer": true
+  },
+  "meta": {
+    "lab_name": "AGRI 2000 ITALIA srl",
+    "lab_country": "Italy",
+    "report_language": "it",
+    "sample_id": "IT30415",
+    "sampling_date": "10/02/2022",
+    "report_date": "28/02/2022",
+    "sampling_depth": "",
+    "crop": ""
+  },
+  "measurements": [
+    {
+      "id": "m001",
+      "analyte": "sand",
+      "pool": "not_applicable",
+      "label": "Sabbia",
+      "label_en": "Sand",
+      "method": "Bouyoucous",
+      "is_derived": false,
+      "value_raw": "51,0",
+      "qualifier": null,
+      "value": 51.0,
+      "unit_raw": "%",
+      "value_normalized": 51.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Sabbia: 51,0 %",
+        "bbox": [
+          0.333,
+          0.336,
+          0.3692,
+          0.3491
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m002",
+      "analyte": "silt",
+      "pool": "not_applicable",
+      "label": "Limo",
+      "label_en": "Silt",
+      "method": "Bouyoucous",
+      "is_derived": false,
+      "value_raw": "34,0",
+      "qualifier": null,
+      "value": 34.0,
+      "unit_raw": "%",
+      "value_normalized": 34.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Limo: 34,0 %",
+        "bbox": [
+          0.333,
+          0.3507,
+          0.3692,
+          0.3638
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m003",
+      "analyte": "clay",
+      "pool": "not_applicable",
+      "label": "Argilla",
+      "label_en": "Clay",
+      "method": "Bouyoucous",
+      "is_derived": false,
+      "value_raw": "15,0",
+      "qualifier": null,
+      "value": 15.0,
+      "unit_raw": "%",
+      "value_normalized": 15.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Argilla: 15,0 %",
+        "bbox": [
+          0.333,
+          0.3654,
+          0.3692,
+          0.3785
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m004",
+      "analyte": "ph",
+      "pool": "not_applicable",
+      "label": "pH (Acqua)",
+      "label_en": "Soil pH in water",
+      "method": "Acqua 1:2",
+      "is_derived": false,
+      "value_raw": "8,24",
+      "qualifier": null,
+      "value": 8.24,
+      "unit_raw": "",
+      "value_normalized": 8.24,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 1,
+        "quote": "pH (Acqua): 8,24",
+        "bbox": [
+          0.333,
+          0.38,
+          0.3691,
+          0.3932
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m005",
+      "analyte": "ec",
+      "pool": "not_applicable",
+      "label": "Salinità dS/m",
+      "label_en": "Salinity",
+      "method": "1:2",
+      "is_derived": false,
+      "value_raw": "0,32",
+      "qualifier": null,
+      "value": 0.32,
+      "unit_raw": "dS/m",
+      "value_normalized": 0.32,
+      "unit_normalized": "dS/m",
+      "provenance": {
+        "page": 1,
+        "quote": "Salinità dS/m: 0,32 dS/m",
+        "bbox": [
+          0.333,
+          0.3947,
+          0.3691,
+          0.4078
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m006",
+      "analyte": "carbonate_total",
+      "pool": "not_applicable",
+      "label": "Calcare Totale %",
+      "label_en": "Total carbonate (CaCO3)",
+      "method": "Gasvolumetrico (De Astis)",
+      "is_derived": false,
+      "value_raw": "8,0",
+      "qualifier": null,
+      "value": 8.0,
+      "unit_raw": "%",
+      "value_normalized": 8.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Calcare Totale %: 8,0 %",
+        "bbox": [
+          0.7779,
+          0.3213,
+          0.8038,
+          0.3344
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m007",
+      "analyte": "carbonate_active",
+      "pool": "not_applicable",
+      "label": "Calcare attivo %",
+      "label_en": "Active lime",
+      "method": "Druineau",
+      "is_derived": false,
+      "value_raw": "4,0",
+      "qualifier": null,
+      "value": 4.0,
+      "unit_raw": "%",
+      "value_normalized": 4.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Calcare attivo %: 4,0 %",
+        "bbox": [
+          0.7779,
+          0.336,
+          0.8038,
+          0.3491
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m008",
+      "analyte": "cec",
+      "pool": "not_applicable",
+      "label": "C.S.C. (meq /100 g)",
+      "label_en": "Cation exchange capacity",
+      "method": null,
+      "is_derived": false,
+      "value_raw": "11,00",
+      "qualifier": null,
+      "value": 11.0,
+      "unit_raw": "meq/100 g",
+      "value_normalized": 11.0,
+      "unit_normalized": "cmol+/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "C.S.C. (meq /100 g): 11,00 meq/100 g",
+        "bbox": [
+          0.7676,
+          0.3507,
+          0.814,
+          0.3638
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m009",
+      "analyte": "c_n_ratio",
+      "pool": "not_applicable",
+      "label": "C/N",
+      "label_en": "C/N ratio",
+      "method": null,
+      "is_derived": false,
+      "value_raw": "5,4",
+      "qualifier": null,
+      "value": 5.4,
+      "unit_raw": "",
+      "value_normalized": 5.4,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 1,
+        "quote": "C/N: 5,4",
+        "bbox": [
+          0.7779,
+          0.3654,
+          0.8038,
+          0.3785
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m010",
+      "analyte": "mg_k_ratio",
+      "pool": "not_applicable",
+      "label": "Mg / K (meq/meq)",
+      "label_en": "Mg/K ratio",
+      "method": null,
+      "is_derived": false,
+      "value_raw": "5,4",
+      "qualifier": null,
+      "value": 5.4,
+      "unit_raw": "meq/meq",
+      "value_normalized": 5.4,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 1,
+        "quote": "Mg / K (meq/meq): 5,4 meq/meq",
+        "bbox": [
+          0.7779,
+          0.38,
+          0.8038,
+          0.3932
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m011",
+      "analyte": "organic_matter",
+      "pool": "not_applicable",
+      "label": "Sostanza Organica",
+      "label_en": "Organic matter",
+      "method": "Walkey Black",
+      "is_derived": false,
+      "value_raw": "0,83",
+      "qualifier": null,
+      "value": 0.83,
+      "unit_raw": "%",
+      "value_normalized": 0.83,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Sostanza Organica: 0,83 %",
+        "bbox": [
+          0.3348,
+          0.4585,
+          0.3673,
+          0.4703
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m012",
+      "analyte": "N",
+      "pool": "total",
+      "label": "Azoto Totale",
+      "label_en": "Total nitrogen",
+      "method": "Kjeldahl",
+      "is_derived": false,
+      "value_raw": "0,90",
+      "qualifier": null,
+      "value": 0.9,
+      "unit_raw": "‰",
+      "value_normalized": 0.9,
+      "unit_normalized": "g/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Azoto Totale: 0,90 ‰",
+        "bbox": [
+          0.3348,
+          0.4731,
+          0.3673,
+          0.485
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m013",
+      "analyte": "P",
+      "pool": "available",
+      "label": "Fosforo assim. P",
+      "label_en": "Available phosphorus",
+      "method": "Olsen",
+      "is_derived": false,
+      "value_raw": "12",
+      "qualifier": null,
+      "value": 12.0,
+      "unit_raw": "ppm",
+      "value_normalized": 12.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Fosforo assim. P: 12 ppm",
+        "bbox": [
+          0.3417,
+          0.4878,
+          0.3602,
+          0.4996
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m014",
+      "analyte": "K",
+      "pool": "exchangeable",
+      "label": "Potassio sc. K",
+      "label_en": "Exchangeable potassium",
+      "method": "Ext Cl.Bario",
+      "is_derived": false,
+      "value_raw": "440",
+      "qualifier": null,
+      "value": 440.0,
+      "unit_raw": "ppm",
+      "value_normalized": 440.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Potassio sc. K: 440 ppm",
+        "bbox": [
+          0.337,
+          0.5025,
+          0.3648,
+          0.5143
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m015",
+      "analyte": "Ca",
+      "pool": "exchangeable",
+      "label": "Calcio sc. Ca",
+      "label_en": "Exchangeable calcium",
+      "method": "Ext Cl.Bario",
+      "is_derived": false,
+      "value_raw": "4584",
+      "qualifier": null,
+      "value": 4584.0,
+      "unit_raw": "ppm",
+      "value_normalized": 4584.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Calcio sc. Ca: 4584 ppm",
+        "bbox": [
+          0.3324,
+          0.5172,
+          0.3695,
+          0.529
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m016",
+      "analyte": "Mg",
+      "pool": "exchangeable",
+      "label": "Magnesio sc. Mg",
+      "label_en": "Exchangeable magnesium",
+      "method": "Ext Cl.Bario",
+      "is_derived": false,
+      "value_raw": "729",
+      "qualifier": null,
+      "value": 729.0,
+      "unit_raw": "ppm",
+      "value_normalized": 729.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Magnesio sc. Mg: 729 ppm",
+        "bbox": [
+          0.337,
+          0.5319,
+          0.3648,
+          0.5437
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m017",
+      "analyte": "Na",
+      "pool": "exchangeable",
+      "label": "Sodio sc. Na",
+      "label_en": "Exchangeable sodium",
+      "method": "Ext Cl.Bario",
+      "is_derived": false,
+      "value_raw": "105",
+      "qualifier": null,
+      "value": 105.0,
+      "unit_raw": "ppm",
+      "value_normalized": 105.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Sodio sc. Na: 105 ppm",
+        "bbox": [
+          0.337,
+          0.5465,
+          0.3648,
+          0.5584
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m018",
+      "analyte": "Fe",
+      "pool": "available",
+      "label": "Ferro ass. Fe",
+      "label_en": "Available iron",
+      "method": null,
+      "is_derived": false,
+      "value_raw": "3,8",
+      "qualifier": null,
+      "value": 3.8,
+      "unit_raw": "ppm",
+      "value_normalized": 3.8,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Ferro ass. Fe: 3,8 ppm",
+        "bbox": [
+          0.3394,
+          0.5612,
+          0.3626,
+          0.573
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m019",
+      "analyte": "Mn",
+      "pool": "available",
+      "label": "Manganese ass. Mn",
+      "label_en": "Available manganese",
+      "method": null,
+      "is_derived": false,
+      "value_raw": "2,6",
+      "qualifier": null,
+      "value": 2.6,
+      "unit_raw": "ppm",
+      "value_normalized": 2.6,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Manganese ass. Mn: 2,6 ppm",
+        "bbox": [
+          0.3394,
+          0.5759,
+          0.3626,
+          0.5877
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m020",
+      "analyte": "Zn",
+      "pool": "available",
+      "label": "Zinco ass. Zn",
+      "label_en": "Available zinc",
+      "method": null,
+      "is_derived": false,
+      "value_raw": "4,0",
+      "qualifier": null,
+      "value": 4.0,
+      "unit_raw": "ppm",
+      "value_normalized": 4.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Zinco ass. Zn: 4,0 ppm",
+        "bbox": [
+          0.3394,
+          0.5906,
+          0.3626,
+          0.6024
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m021",
+      "analyte": "Cu",
+      "pool": "available",
+      "label": "Rame ass. Cu",
+      "label_en": "Available copper",
+      "method": "Lindsay e Norwell",
+      "is_derived": false,
+      "value_raw": "1,1",
+      "qualifier": null,
+      "value": 1.1,
+      "unit_raw": "ppm",
+      "value_normalized": 1.1,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Rame ass. Cu: 1,1 ppm",
+        "bbox": [
+          0.3394,
+          0.6053,
+          0.3626,
+          0.6171
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m022",
+      "analyte": "B",
+      "pool": "available",
+      "label": "Boro ass. B",
+      "label_en": "Available boron",
+      "method": "Azometina H",
+      "is_derived": false,
+      "value_raw": "0,5",
+      "qualifier": null,
+      "value": 0.5,
+      "unit_raw": "ppm",
+      "value_normalized": 0.5,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Boro ass. B: 0,5 ppm",
+        "bbox": [
+          0.3394,
+          0.6199,
+          0.3626,
+          0.6318
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    }
+  ],
+  "lab_targets": [],
+  "advice": [],
+  "warnings": [],
+  "run": {
+    "model": "claude-haiku-5-5",
+    "method": "vision+text",
+    "prompt_version": "v1",
+    "input_tokens": 9729,
+    "output_tokens": 2078,
+    "seconds": 10.4
+  }
+}

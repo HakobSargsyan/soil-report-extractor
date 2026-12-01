@@ -1,0 +1,34 @@
+{
+  "report": "reports/private/agri2000_italy_2022_A6.pdf",
+  "source": "Orchard report supplied with the AygiGen task (AGRI 2000 Italia, Italian, 1 page)",
+  "notes": [
+    "Cu (1,1) and B (0,5) are printed one line lower than their labels in the PDF text layer; the page image is the authority.",
+    "Rating bars (M.BAS..M.ALTO) are lab interpretation, not measurements.",
+    "A hidden header text '8,24 8 4' duplicates pH; it is not visible on the page and is not a separate measurement."
+  ],
+  "columns": ["page", "label", "analyte", "pool", "value", "unit"],
+  "measurements": [
+    [1, "Sabbia %", "sand", "not_applicable", "51,0", "%"],
+    [1, "Limo %", "silt", "not_applicable", "34,0", "%"],
+    [1, "Argilla %", "clay", "not_applicable", "15,0", "%"],
+    [1, "pH (Acqua)", "ph", "not_applicable", "8,24", ""],
+    [1, "Salinità dS/m", "ec", "not_applicable", "0,32", "dS/m"],
+    [1, "Calcare Totale %", "carbonate_total", "not_applicable", "8,0", "%"],
+    [1, "Calcare attivo %", "carbonate_active", "not_applicable", "4,0", "%"],
+    [1, "C.S.C. (meq /100 g)", "cec", "not_applicable", "11,00", "meq/100 g"],
+    [1, "C/N", "c_n_ratio", "not_applicable", "5,4", ""],
+    [1, "Mg / K (meq/meq)", "mg_k_ratio", "not_applicable", "5,4", ""],
+    [1, "Sostanza Organica %", "organic_matter", "not_applicable", "0,83", "%"],
+    [1, "Azoto Totale ‰", "N", "total", "0,90", "‰"],
+    [1, "Fosforo assim. P ppm", "P", "available", "12", "ppm"],
+    [1, "Potassio sc. K ppm", "K", "exchangeable", "440", "ppm"],
+    [1, "Calcio sc. Ca ppm", "Ca", "exchangeable", "4584", "ppm"],
+    [1, "Magnesio sc. Mg ppm", "Mg", "exchangeable", "729", "ppm"],
+    [1, "Sodio sc. Na ppm", "Na", "exchangeable", "105", "ppm"],
+    [1, "Ferro ass. Fe ppm", "Fe", "available", "3,8", "ppm"],
+    [1, "Manganese ass. Mn ppm", "Mn", "available", "2,6", "ppm"],
+    [1, "Zinco ass. Zn ppm", "Zn", "available", "4,0", "ppm"],
+    [1, "Rame ass. Cu ppm", "Cu", "available", "1,1", "ppm"],
+    [1, "Boro ass. B ppm", "B", "available", "0,5", "ppm"]
+  ]
+}

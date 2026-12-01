@@ -1,0 +1,90 @@
+{
+  "micro": {
+    "recall": 1.0,
+    "precision": 0.9848,
+    "analyte_acc": 0.9923,
+    "pool_acc": 0.9923,
+    "unit_value_acc": 1.0,
+    "fully_correct_recall": 0.9923,
+    "auto_accept_precision": 1.0,
+    "auto_accept_rate": 0.9697,
+    "input_tokens": 63139,
+    "output_tokens": 26462,
+    "seconds": 95.8
+  },
+  "per_report": {
+    "agri2000_italy_2022_A6": {
+      "n_gt": 22,
+      "n_pred": 22,
+      "n_matched": 22,
+      "recall": 1.0,
+      "precision": 1.0,
+      "analyte_acc": 1.0,
+      "pool_acc": 1.0,
+      "unit_value_acc": 1.0,
+      "fully_correct_recall": 1.0,
+      "auto_accept_rate": 1.0,
+      "auto_accept_precision": 1.0,
+      "provenance_verified": 1.0,
+      "n_lab_targets": 0,
+      "n_advice": 0,
+      "misses": [],
+      "false_positives": [],
+      "field_errors": [],
+      "input_tokens": 9729,
+      "output_tokens": 2078,
+      "seconds": 10.4
+    },
+    "eurofins_2024_N4_A6": {
+      "n_gt": 93,
+      "n_pred": 95,
+      "n_matched": 93,
+      "recall": 1.0,
+      "precision": 0.9789,
+      "analyte_acc": 0.9892,
+      "pool_acc": 1.0,
+      "unit_value_acc": 1.0,
+      "fully_correct_recall": 0.9892,
+      "auto_accept_rate": 0.9579,
+      "auto_accept_precision": 1.0,
+      "provenance_verified": 1.0,
+      "n_lab_targets": 44,
+      "n_advice": 48,
+      "misses": [],
+      "false_positives": [
+        "p5 Organic matter stock after 1 year (figure) = 2,3 % [other]",
+        "p5 Yearly breakdown rate (percentage) of the total organic matter content (%) = 3,1 % [other]"
+      ],
+      "field_errors": [
+        "p2 Soil crumbling: want soil_crumbling/not_applicable/, got other/not_applicable/"
+      ],
+      "input_tokens": 38907,
+      "output_tokens": 21380,
+      "seconds": 70.3
+    },
+    "pennstate_sample_tree_fruit": {
+      "n_gt": 15,
+      "n_pred": 15,
+      "n_matched": 15,
+      "recall": 1.0,
+      "precision": 1.0,
+      "analyte_acc": 1.0,
+      "pool_acc": 0.9333,
+      "unit_value_acc": 1.0,
+      "fully_correct_recall": 1.0,
+      "auto_accept_rate": 1.0,
+      "auto_accept_precision": 1.0,
+      "provenance_verified": 1.0,
+      "n_lab_targets": 9,
+      "n_advice": 9,
+      "misses": [],
+      "false_positives": [],
+      "field_errors": [
+        "p1 Acidity: want acidity/exchangeable/cmol+/kg, got acidity/not_applicable/cmol+/kg"
+      ],
+      "input_tokens": 14503,
+      "output_tokens": 3004,
+      "seconds": 15.1
+    }
+  }
+}

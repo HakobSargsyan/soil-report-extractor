@@ -1,0 +1,3622 @@
+{
+  "schema_version": "0.1.0",
+  "source": {
+    "file_name": "eurofins_2024_N4_A6.pdf",
+    "sha256": "fe7468d73af0f66ecf5cd374af4d5ff7fc09f11bb21d289522b7a77a3d5999ae",
+    "media_type": "application/pdf",
+    "pages": 7,
+    "has_text_layer": true
+  },
+  "meta": {
+    "lab_name": "Eurofins Agro Testing Wageningen BV",
+    "lab_country": "Netherlands",
+    "report_language": "en",
+    "sample_id": "N4: A6",
+    "sampling_date": "07-11-2024",
+    "report_date": "13-11-2024",
+    "sampling_depth": "20 - 30 cm",
+    "crop": "Apple (Golden Delicious), Cherries (Sweet), Walnut"
+  },
+  "measurements": [
+    {
+      "id": "m001",
+      "analyte": "N",
+      "pool": "total",
+      "label": "Total N stock",
+      "label_en": "Total nitrogen stock",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "1320",
+      "qualifier": null,
+      "value": 1320.0,
+      "unit_raw": "kg N/ha",
+      "value_normalized": 1320.0,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Total N stock: 1320 kg N/ha",
+        "bbox": [
+          0.4741,
+          0.3449,
+          0.5041,
+          0.3545
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m002",
+      "analyte": "c_n_ratio",
+      "pool": "not_applicable",
+      "label": "C/N ratio",
+      "label_en": "C/N ratio",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "11",
+      "qualifier": null,
+      "value": 11.0,
+      "unit_raw": "",
+      "value_normalized": 11.0,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 1,
+        "quote": "C/N ratio: 11",
+        "bbox": [
+          0.474,
+          0.3552,
+          0.4891,
+          0.3647
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m003",
+      "analyte": "n_supplying_capacity",
+      "pool": "not_applicable",
+      "label": "N-supplying capacity",
+      "label_en": "N-supplying capacity",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "25",
+      "qualifier": null,
+      "value": 25.0,
+      "unit_raw": "kg N/ha",
+      "value_normalized": 25.0,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "N-supplying capacity: 25 kg N/ha",
+        "bbox": [
+          0.474,
+          0.3654,
+          0.489,
+          0.375
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m004",
+      "analyte": "S",
+      "pool": "available",
+      "label": "S-plant available",
+      "label_en": "Plant-available sulphur",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "50",
+      "qualifier": null,
+      "value": 50.0,
+      "unit_raw": "kg S/ha",
+      "value_normalized": 50.0,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "S-plant available: 50 kg S/ha",
+        "bbox": [
+          0.474,
+          0.3859,
+          0.489,
+          0.3955
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m005",
+      "analyte": "S",
+      "pool": "total",
+      "label": "Total S stock",
+      "label_en": "Total sulphur stock",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "1020",
+      "qualifier": null,
+      "value": 1020.0,
+      "unit_raw": "kg S/ha",
+      "value_normalized": 1020.0,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Total S stock: 1020 kg S/ha",
+        "bbox": [
+          0.4741,
+          0.3962,
+          0.5041,
+          0.4058
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m006",
+      "analyte": "c_s_ratio",
+      "pool": "not_applicable",
+      "label": "C/S ratio",
+      "label_en": "C/S ratio",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "15",
+      "qualifier": null,
+      "value": 15.0,
+      "unit_raw": "",
+      "value_normalized": 15.0,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 1,
+        "quote": "C/S ratio: 15",
+        "bbox": [
+          0.4741,
+          0.4065,
+          0.4891,
+          0.416
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m007",
+      "analyte": "s_supplying_capacity",
+      "pool": "not_applicable",
+      "label": "S-supplying capacity",
+      "label_en": "S-supplying capacity",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "24",
+      "qualifier": null,
+      "value": 24.0,
+      "unit_raw": "kg S/ha",
+      "value_normalized": 24.0,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "S-supplying capacity: 24 kg S/ha",
+        "bbox": [
+          0.474,
+          0.4167,
+          0.489,
+          0.4263
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m008",
+      "analyte": "P",
+      "pool": "available",
+      "label": "P-plant available",
+      "label_en": "Plant-available phosphorus",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "3,9",
+      "qualifier": null,
+      "value": 3.9,
+      "unit_raw": "kg P/ha",
+      "value_normalized": 3.9,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "P-plant available: 3,9 kg P/ha",
+        "bbox": [
+          0.474,
+          0.4373,
+          0.4928,
+          0.4468
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m009",
+      "analyte": "P",
+      "pool": "stock",
+      "label": "P-soil stock",
+      "label_en": "Soil stock phosphorus",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "250",
+      "qualifier": null,
+      "value": 250.0,
+      "unit_raw": "kg P/ha",
+      "value_normalized": 250.0,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "P-soil stock: 250 kg P/ha",
+        "bbox": [
+          0.4741,
+          0.4475,
+          0.4966,
+          0.4571
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m010",
+      "analyte": "K",
+      "pool": "available",
+      "label": "K-plant available",
+      "label_en": "Plant-available potassium",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "225",
+      "qualifier": null,
+      "value": 225.0,
+      "unit_raw": "kg K/ha",
+      "value_normalized": 225.0,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "K-plant available: 225 kg K/ha",
+        "bbox": [
+          0.474,
+          0.468,
+          0.4966,
+          0.4776
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m011",
+      "analyte": "K",
+      "pool": "stock",
+      "label": "K-soil stock",
+      "label_en": "Soil stock potassium",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "225",
+      "qualifier": null,
+      "value": 225.0,
+      "unit_raw": "kg K/ha",
+      "value_normalized": 225.0,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "K-soil stock: 225 kg K/ha",
+        "bbox": [
+          0.4741,
+          0.4783,
+          0.4966,
+          0.4878
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m012",
+      "analyte": "Ca",
+      "pool": "available",
+      "label": "Ca-plant available",
+      "label_en": "Plant-available calcium",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "220",
+      "qualifier": null,
+      "value": 220.0,
+      "unit_raw": "kg Ca/ha",
+      "value_normalized": 220.0,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Ca-plant available: 220 kg Ca/ha",
+        "bbox": [
+          0.474,
+          0.4988,
+          0.4965,
+          0.5084
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m013",
+      "analyte": "Ca",
+      "pool": "stock",
+      "label": "Ca-soil stock",
+      "label_en": "Soil stock calcium",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "6430",
+      "qualifier": null,
+      "value": 6430.0,
+      "unit_raw": "kg Ca/ha",
+      "value_normalized": 6430.0,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Ca-soil stock: 6430 kg Ca/ha",
+        "bbox": [
+          0.474,
+          0.5091,
+          0.5041,
+          0.5186
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m014",
+      "analyte": "Mg",
+      "pool": "available",
+      "label": "Mg-plant available",
+      "label_en": "Plant-available magnesium",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "615",
+      "qualifier": null,
+      "value": 615.0,
+      "unit_raw": "kg Mg/ha",
+      "value_normalized": 615.0,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Mg-plant available: 615 kg Mg/ha",
+        "bbox": [
+          0.474,
+          0.5296,
+          0.4965,
+          0.5392
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m015",
+      "analyte": "Mg",
+      "pool": "stock",
+      "label": "Mg-soil stock",
+      "label_en": "Soil stock magnesium",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "515",
+      "qualifier": null,
+      "value": 515.0,
+      "unit_raw": "kg Mg/ha",
+      "value_normalized": 515.0,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Mg-soil stock: 515 kg Mg/ha",
+        "bbox": [
+          0.474,
+          0.5399,
+          0.4966,
+          0.5494
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m016",
+      "analyte": "Na",
+      "pool": "available",
+      "label": "Na-plant available",
+      "label_en": "Plant-available sodium",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "265",
+      "qualifier": null,
+      "value": 265.0,
+      "unit_raw": "kg Na/ha",
+      "value_normalized": 265.0,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Na-plant available: 265 kg Na/ha",
+        "bbox": [
+          0.474,
+          0.5604,
+          0.4965,
+          0.5699
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m017",
+      "analyte": "Na",
+      "pool": "stock",
+      "label": "Na-soil stock",
+      "label_en": "Soil stock sodium",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "218",
+      "qualifier": null,
+      "value": 218.0,
+      "unit_raw": "kg Na/ha",
+      "value_normalized": 218.0,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Na-soil stock: 218 kg Na/ha",
+        "bbox": [
+          0.474,
+          0.5707,
+          0.4966,
+          0.5802
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m018",
+      "analyte": "Si",
+      "pool": "available",
+      "label": "Si-plant available",
+      "label_en": "Plant-available silicon",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "188810",
+      "qualifier": null,
+      "value": 188810.0,
+      "unit_raw": "g Si/ha",
+      "value_normalized": 188.81,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Si-plant available: 188810 g Si/ha",
+        "bbox": [
+          0.474,
+          0.5912,
+          0.5191,
+          0.6007
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m019",
+      "analyte": "Fe",
+      "pool": "available",
+      "label": "Fe-plant available",
+      "label_en": "Plant-available iron",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "6580",
+      "qualifier": null,
+      "value": 6580.0,
+      "unit_raw": "g Fe/ha",
+      "value_normalized": 6.58,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Fe-plant available: 6580 g Fe/ha",
+        "bbox": [
+          0.474,
+          0.6014,
+          0.5041,
+          0.611
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m020",
+      "analyte": "Zn",
+      "pool": "available",
+      "label": "Zn-plant available",
+      "label_en": "Plant-available zinc",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "< 140",
+      "qualifier": "<",
+      "value": 140.0,
+      "unit_raw": "g Zn/ha",
+      "value_normalized": 0.14,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Zn-plant available: < 140 g Zn/ha",
+        "bbox": [
+          0.474,
+          0.6117,
+          0.5082,
+          0.6212
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m021",
+      "analyte": "Mn",
+      "pool": "available",
+      "label": "Mn-plant available",
+      "label_en": "Plant-available manganese",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "< 370",
+      "qualifier": "<",
+      "value": 370.0,
+      "unit_raw": "g Mn/ha",
+      "value_normalized": 0.37,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Mn-plant available: < 370 g Mn/ha",
+        "bbox": [
+          0.474,
+          0.622,
+          0.5082,
+          0.6315
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m022",
+      "analyte": "Cu",
+      "pool": "available",
+      "label": "Cu-plant available",
+      "label_en": "Plant-available copper",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "65",
+      "qualifier": null,
+      "value": 65.0,
+      "unit_raw": "g Cu/ha",
+      "value_normalized": 0.065,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Cu-plant available: 65 g Cu/ha",
+        "bbox": [
+          0.474,
+          0.6322,
+          0.489,
+          0.6418
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m023",
+      "analyte": "Co",
+      "pool": "available",
+      "label": "Co-plant available",
+      "label_en": "Plant-available cobalt",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "10",
+      "qualifier": null,
+      "value": 10.0,
+      "unit_raw": "g Co/ha",
+      "value_normalized": 0.01,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Co-plant available: 10 g Co/ha",
+        "bbox": [
+          0.474,
+          0.6425,
+          0.489,
+          0.652
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m024",
+      "analyte": "B",
+      "pool": "available",
+      "label": "B-plant available",
+      "label_en": "Plant-available boron",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "1485",
+      "qualifier": null,
+      "value": 1485.0,
+      "unit_raw": "g B/ha",
+      "value_normalized": 1.485,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "B-plant available: 1485 g B/ha",
+        "bbox": [
+          0.474,
+          0.6527,
+          0.5041,
+          0.6623
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m025",
+      "analyte": "Mo",
+      "pool": "available",
+      "label": "Mo-plant available",
+      "label_en": "Plant-available molybdenum",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "20",
+      "qualifier": null,
+      "value": 20.0,
+      "unit_raw": "g Mo/ha",
+      "value_normalized": 0.02,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Mo-plant available: 20 g Mo/ha",
+        "bbox": [
+          0.6253,
+          0.3859,
+          0.6404,
+          0.3955
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m026",
+      "analyte": "Se",
+      "pool": "available",
+      "label": "Se-plant available",
+      "label_en": "Plant-available selenium",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "7,1",
+      "qualifier": null,
+      "value": 7.1,
+      "unit_raw": "g Se/ha",
+      "value_normalized": 0.0071,
+      "unit_normalized": "kg/ha",
+      "provenance": {
+        "page": 1,
+        "quote": "Se-plant available: 7,1 g Se/ha",
+        "bbox": [
+          0.474,
+          0.6733,
+          0.4928,
+          0.6828
+        ],
+        "verified": true
+      },
+      "flags": [
+        "area_based",
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m027",
+      "analyte": "ph",
+      "pool": "not_applicable",
+      "label": "Acidity (pH)",
+      "label_en": "Soil pH",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "6,8",
+      "qualifier": null,
+      "value": 6.8,
+      "unit_raw": "",
+      "value_normalized": 6.8,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 1,
+        "quote": "Acidity (pH): 6,8",
+        "bbox": [
+          0.4741,
+          0.6938,
+          0.4928,
+          0.7033
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m028",
+      "analyte": "organic_carbon",
+      "pool": "not_applicable",
+      "label": "C-organic",
+      "label_en": "Organic carbon",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "1,03",
+      "qualifier": null,
+      "value": 1.03,
+      "unit_raw": "%",
+      "value_normalized": 1.03,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "C-organic: 1,03 %",
+        "bbox": [
+          0.4741,
+          0.7143,
+          0.5003,
+          0.7239
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m029",
+      "analyte": "organic_matter",
+      "pool": "not_applicable",
+      "label": "Organic matter",
+      "label_en": "Organic matter",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "2,6",
+      "qualifier": null,
+      "value": 2.6,
+      "unit_raw": "%",
+      "value_normalized": 2.6,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Organic matter: 2,6 %",
+        "bbox": [
+          0.4741,
+          0.7246,
+          0.4928,
+          0.7341
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m030",
+      "analyte": "soc_som_ratio",
+      "pool": "not_applicable",
+      "label": "SOC/SOM ratio",
+      "label_en": "Organic carbon to organic matter ratio",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "0,40",
+      "qualifier": null,
+      "value": 0.4,
+      "unit_raw": "",
+      "value_normalized": 0.4,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 1,
+        "quote": "SOC/SOM ratio: 0,40",
+        "bbox": [
+          0.4741,
+          0.7348,
+          0.5004,
+          0.7444
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m031",
+      "analyte": "carbonate_total",
+      "pool": "not_applicable",
+      "label": "Carbonate lime",
+      "label_en": "Carbonate lime",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "3,7",
+      "qualifier": null,
+      "value": 3.7,
+      "unit_raw": "%",
+      "value_normalized": 3.7,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Carbonate lime: 3,7 %",
+        "bbox": [
+          0.4741,
+          0.7554,
+          0.4928,
+          0.7649
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m032",
+      "analyte": "clay",
+      "pool": "not_applicable",
+      "label": "Clay (<2 µm)",
+      "label_en": "Clay",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "30",
+      "qualifier": null,
+      "value": 30.0,
+      "unit_raw": "%",
+      "value_normalized": 30.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Clay (<2 µm): 30 %",
+        "bbox": [
+          0.4741,
+          0.7759,
+          0.4891,
+          0.7854
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m033",
+      "analyte": "silt",
+      "pool": "not_applicable",
+      "label": "Silt (2-50 µm)",
+      "label_en": "Silt",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "53",
+      "qualifier": null,
+      "value": 53.0,
+      "unit_raw": "%",
+      "value_normalized": 53.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Silt (2-50 µm): 53 %",
+        "bbox": [
+          0.4741,
+          0.7861,
+          0.4891,
+          0.7957
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m034",
+      "analyte": "sand",
+      "pool": "not_applicable",
+      "label": "Sand (>50 µm)",
+      "label_en": "Sand",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "11",
+      "qualifier": null,
+      "value": 11.0,
+      "unit_raw": "%",
+      "value_normalized": 11.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Sand (>50 µm): 11 %",
+        "bbox": [
+          0.4741,
+          0.7964,
+          0.4891,
+          0.8059
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m035",
+      "analyte": "fraction_lt16um",
+      "pool": "not_applicable",
+      "label": "<16 µm",
+      "label_en": "Particles smaller than 16 µm",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "46",
+      "qualifier": null,
+      "value": 46.0,
+      "unit_raw": "%",
+      "value_normalized": 46.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "<16 µm: 46 %",
+        "bbox": [
+          0.4741,
+          0.8067,
+          0.4891,
+          0.8162
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m036",
+      "analyte": "cec",
+      "pool": "not_applicable",
+      "label": "Cation Exch. Cap.(CEC)",
+      "label_en": "Cation exchange capacity",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "263",
+      "qualifier": null,
+      "value": 263.0,
+      "unit_raw": "mmol+/kg",
+      "value_normalized": 26.3,
+      "unit_normalized": "cmol+/kg",
+      "provenance": {
+        "page": 1,
+        "quote": "Cation Exch. Cap.(CEC): 263 mmol+/kg",
+        "bbox": [
+          0.474,
+          0.8272,
+          0.4965,
+          0.8367
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m037",
+      "analyte": "base_saturation",
+      "pool": "not_applicable",
+      "label": "CEC-saturation",
+      "label_en": "CEC saturation",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "100",
+      "qualifier": null,
+      "value": 100.0,
+      "unit_raw": "%",
+      "value_normalized": 100.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "CEC-saturation: 100 %",
+        "bbox": [
+          0.4741,
+          0.8374,
+          0.4966,
+          0.847
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m038",
+      "analyte": "sat_Ca",
+      "pool": "not_applicable",
+      "label": "Ca-saturation",
+      "label_en": "Ca saturation of CEC",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "85",
+      "qualifier": null,
+      "value": 85.0,
+      "unit_raw": "%",
+      "value_normalized": 85.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Ca-saturation: 85 %",
+        "bbox": [
+          0.4741,
+          0.8477,
+          0.4891,
+          0.8573
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m039",
+      "analyte": "sat_Mg",
+      "pool": "not_applicable",
+      "label": "Mg-saturation",
+      "label_en": "Mg saturation of CEC",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "11",
+      "qualifier": null,
+      "value": 11.0,
+      "unit_raw": "%",
+      "value_normalized": 11.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Mg-saturation: 11 %",
+        "bbox": [
+          0.4741,
+          0.858,
+          0.4891,
+          0.8675
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m040",
+      "analyte": "sat_K",
+      "pool": "not_applicable",
+      "label": "K-saturation",
+      "label_en": "K saturation of CEC",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "1,5",
+      "qualifier": null,
+      "value": 1.5,
+      "unit_raw": "%",
+      "value_normalized": 1.5,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "K-saturation: 1,5 %",
+        "bbox": [
+          0.4741,
+          0.8682,
+          0.4928,
+          0.8778
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m041",
+      "analyte": "sat_Na",
+      "pool": "not_applicable",
+      "label": "Na-saturation",
+      "label_en": "Na saturation of CEC",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "2,5",
+      "qualifier": null,
+      "value": 2.5,
+      "unit_raw": "%",
+      "value_normalized": 2.5,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Na-saturation: 2,5 %",
+        "bbox": [
+          0.4741,
+          0.8785,
+          0.4928,
+          0.888
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m042",
+      "analyte": "sat_H",
+      "pool": "not_applicable",
+      "label": "H-saturation",
+      "label_en": "H saturation of CEC",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "< 0,1",
+      "qualifier": "<",
+      "value": 0.1,
+      "unit_raw": "%",
+      "value_normalized": 0.1,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "H-saturation: < 0,1 %",
+        "bbox": [
+          0.4741,
+          0.8888,
+          0.5045,
+          0.8983
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m043",
+      "analyte": "sat_Al",
+      "pool": "not_applicable",
+      "label": "Al-saturation",
+      "label_en": "Al saturation of CEC",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "< 0,1",
+      "qualifier": "<",
+      "value": 0.1,
+      "unit_raw": "%",
+      "value_normalized": 0.1,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 1,
+        "quote": "Al-saturation: < 0,1 %",
+        "bbox": [
+          0.4741,
+          0.8888,
+          0.5045,
+          0.8983
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m044",
+      "analyte": "other",
+      "pool": "not_applicable",
+      "label": "Soil crumbling",
+      "label_en": "Soil crumbling score",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "5,1",
+      "qualifier": null,
+      "value": 5.1,
+      "unit_raw": "score",
+      "value_normalized": 5.1,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 2,
+        "quote": "Soil crumbling: 5,1 score",
+        "bbox": [
+          0.474,
+          0.1192,
+          0.4928,
+          0.1287
+        ],
+        "verified": true
+      },
+      "flags": [
+        "analyte_other",
+        "derived_by_lab"
+      ],
+      "status": "needs_review"
+    },
+    {
+      "id": "m045",
+      "analyte": "soil_slaking",
+      "pool": "not_applicable",
+      "label": "Soil slaking",
+      "label_en": "Soil slaking score",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "6,4",
+      "qualifier": null,
+      "value": 6.4,
+      "unit_raw": "score",
+      "value_normalized": 6.4,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 2,
+        "quote": "Soil slaking: 6,4 score",
+        "bbox": [
+          0.474,
+          0.1294,
+          0.4928,
+          0.139
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m046",
+      "analyte": "wind_erosion_risk",
+      "pool": "not_applicable",
+      "label": "Risk of wind erosion",
+      "label_en": "Risk of wind erosion score",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "9,2",
+      "qualifier": null,
+      "value": 9.2,
+      "unit_raw": "score",
+      "value_normalized": 9.2,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 2,
+        "quote": "Risk of wind erosion: 9,2 score",
+        "bbox": [
+          0.474,
+          0.1397,
+          0.4928,
+          0.1492
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m047",
+      "analyte": "moisture_retention",
+      "pool": "not_applicable",
+      "label": "Moisture retention cap.",
+      "label_en": "Moisture retention capacity",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "17",
+      "qualifier": null,
+      "value": 17.0,
+      "unit_raw": "mm",
+      "value_normalized": 17.0,
+      "unit_normalized": "mm",
+      "provenance": {
+        "page": 2,
+        "quote": "Moisture retention cap.: 17 mm",
+        "bbox": [
+          0.474,
+          0.1944,
+          0.4891,
+          0.204
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m048",
+      "analyte": "microbial_biomass",
+      "pool": "not_applicable",
+      "label": "Microbial biomass",
+      "label_en": "Microbial biomass",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "586",
+      "qualifier": null,
+      "value": 586.0,
+      "unit_raw": "mg C/kg",
+      "value_normalized": 586.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 2,
+        "quote": "Microbial biomass: 586 mg C/kg",
+        "bbox": [
+          0.474,
+          0.2149,
+          0.4966,
+          0.2245
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m049",
+      "analyte": "microbial_activity",
+      "pool": "not_applicable",
+      "label": "Microbial activity",
+      "label_en": "Microbial activity",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "< 1",
+      "qualifier": "<",
+      "value": 1.0,
+      "unit_raw": "mg N/kg",
+      "value_normalized": 1.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 2,
+        "quote": "Microbial activity: < 1 mg N/kg",
+        "bbox": [
+          0.474,
+          0.2252,
+          0.4932,
+          0.2347
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m050",
+      "analyte": "fungal_bacterial_ratio",
+      "pool": "not_applicable",
+      "label": "Fungal/bacterial ratio",
+      "label_en": "Fungal/bacterial ratio",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "0,8",
+      "qualifier": null,
+      "value": 0.8,
+      "unit_raw": "",
+      "value_normalized": 0.8,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 2,
+        "quote": "Fungal/bacterial ratio: 0,8",
+        "bbox": [
+          0.474,
+          0.2354,
+          0.4928,
+          0.245
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m051",
+      "analyte": "p_supplying_capacity",
+      "pool": "not_applicable",
+      "label": "P-supplying capacity",
+      "label_en": "P-supplying capacity",
+      "method": null,
+      "is_derived": false,
+      "value_raw": "15",
+      "qualifier": null,
+      "value": 15.0,
+      "unit_raw": "",
+      "value_normalized": 15.0,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 4,
+        "quote": "P-supplying capacity: 15",
+        "bbox": [
+          0.7159,
+          0.1978,
+          0.7309,
+          0.2074
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m052",
+      "analyte": "other",
+      "pool": "not_applicable",
+      "label": "Organic matter stock after 1 year (figure)",
+      "label_en": "Organic matter remaining after 1 year if no organic matter supplied",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "2,3",
+      "qualifier": null,
+      "value": 2.3,
+      "unit_raw": "%",
+      "value_normalized": 2.3,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 5,
+        "quote": "Organic matter stock after 1 year (figure): 2,3 %",
+        "bbox": [
+          0.2307,
+          0.1576,
+          0.2495,
+          0.1672
+        ],
+        "verified": true
+      },
+      "flags": [
+        "analyte_other",
+        "derived_by_lab"
+      ],
+      "status": "needs_review"
+    },
+    {
+      "id": "m053",
+      "analyte": "organic_matter",
+      "pool": "not_applicable",
+      "label": "Organic matter",
+      "label_en": "Organic matter (figure)",
+      "method": null,
+      "is_derived": false,
+      "value_raw": "2,6",
+      "qualifier": null,
+      "value": 2.6,
+      "unit_raw": "%",
+      "value_normalized": 2.6,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 5,
+        "quote": "Organic matter: 2,6 %",
+        "bbox": [
+          0.4717,
+          0.1576,
+          0.4905,
+          0.1672
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m054",
+      "analyte": "other",
+      "pool": "not_applicable",
+      "label": "Yearly breakdown rate (percentage) of the total organic matter content (%)",
+      "label_en": "Yearly breakdown rate of organic matter",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "3,1",
+      "qualifier": null,
+      "value": 3.1,
+      "unit_raw": "%",
+      "value_normalized": 3.1,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 5,
+        "quote": "Yearly breakdown rate (percentage) of the total organic matter content (%): 3,1 %",
+        "bbox": [
+          0.6241,
+          0.1884,
+          0.6428,
+          0.198
+        ],
+        "verified": true
+      },
+      "flags": [
+        "analyte_other",
+        "derived_by_lab"
+      ],
+      "status": "needs_review"
+    },
+    {
+      "id": "m055",
+      "analyte": "field_capacity",
+      "pool": "not_applicable",
+      "label": "Field capacity (pF 2,0)",
+      "label_en": "Moisture at field capacity",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "37,1",
+      "qualifier": null,
+      "value": 37.1,
+      "unit_raw": "% moisture",
+      "value_normalized": 37.1,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 6,
+        "quote": "Field capacity (pF 2,0): 37,1 % moisture",
+        "bbox": [
+          0.7765,
+          0.5236,
+          0.8028,
+          0.5332
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m056",
+      "analyte": "irrigation_point",
+      "pool": "not_applicable",
+      "label": "Irrigation point (pF 3,3)",
+      "label_en": "Moisture at irrigation point",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "26,0",
+      "qualifier": null,
+      "value": 26.0,
+      "unit_raw": "% moisture",
+      "value_normalized": 26.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 6,
+        "quote": "Irrigation point (pF 3,3): 26,0 % moisture",
+        "bbox": [
+          0.6544,
+          0.6014,
+          0.6807,
+          0.611
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m057",
+      "analyte": "wilting_point",
+      "pool": "not_applicable",
+      "label": "Wilting point (pF 4,2)",
+      "label_en": "Moisture at wilting point",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "19,9",
+      "qualifier": null,
+      "value": 19.9,
+      "unit_raw": "% moisture",
+      "value_normalized": 19.9,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 6,
+        "quote": "Wilting point (pF 4,2): 19,9 % moisture",
+        "bbox": [
+          0.7765,
+          0.5459,
+          0.8028,
+          0.5554
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m058",
+      "analyte": "moisture_retention",
+      "pool": "not_applicable",
+      "label": "plant available water in the sampled layer",
+      "label_en": "Plant-available water in sampled layer",
+      "method": null,
+      "is_derived": true,
+      "value_raw": "17",
+      "qualifier": null,
+      "value": 17.0,
+      "unit_raw": "mm",
+      "value_normalized": 17.0,
+      "unit_normalized": "mm",
+      "provenance": {
+        "page": 6,
+        "quote": "plant available water in the sampled layer: 17 mm",
+        "bbox": [
+          0.9306,
+          0.4792,
+          0.9456,
+          0.4887
+        ],
+        "verified": true
+      },
+      "flags": [
+        "derived_by_lab"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m059",
+      "analyte": "N",
+      "pool": "total",
+      "label": "Total nitrogen stock",
+      "label_en": "Total nitrogen stock",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "920",
+      "qualifier": null,
+      "value": 920.0,
+      "unit_raw": "mg N/kg",
+      "value_normalized": 920.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Total nitrogen stock: 920 mg N/kg",
+        "bbox": [
+          0.3227,
+          0.0971,
+          0.3395,
+          0.1043
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m060",
+      "analyte": "S",
+      "pool": "available",
+      "label": "S-plant available",
+      "label_en": "Plant-available sulphur",
+      "method": "Em: CCL3",
+      "is_derived": false,
+      "value_raw": "34,6",
+      "qualifier": null,
+      "value": 34.6,
+      "unit_raw": "mg S/kg",
+      "value_normalized": 34.6,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "S-plant available: 34,6 mg S/kg",
+        "bbox": [
+          0.3227,
+          0.1057,
+          0.3423,
+          0.1128
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m061",
+      "analyte": "S",
+      "pool": "total",
+      "label": "Total sulphur stock",
+      "label_en": "Total sulphur",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "710",
+      "qualifier": null,
+      "value": 710.0,
+      "unit_raw": "mg S/kg",
+      "value_normalized": 710.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Total sulphur stock: 710 mg S/kg",
+        "bbox": [
+          0.3227,
+          0.1142,
+          0.3395,
+          0.1214
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m062",
+      "analyte": "P",
+      "pool": "available",
+      "label": "P-plant available",
+      "label_en": "Plant-available phosphorus",
+      "method": "Em: CCL3 (Gw NEN 15923-1)",
+      "is_derived": false,
+      "value_raw": "2,7",
+      "qualifier": null,
+      "value": 2.7,
+      "unit_raw": "mg P/kg",
+      "value_normalized": 2.7,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "P-plant available: 2,7 mg P/kg",
+        "bbox": [
+          0.3227,
+          0.1228,
+          0.3367,
+          0.1299
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m063",
+      "analyte": "P",
+      "pool": "stock",
+      "label": "P-soil stock",
+      "label_en": "Soil stock phosphorus (as P2O5)",
+      "method": "PAL1: Gw NEN 5793",
+      "is_derived": false,
+      "value_raw": "40",
+      "qualifier": null,
+      "value": 40.0,
+      "unit_raw": "mg P2O5/100 g",
+      "value_normalized": 174.56,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "P-soil stock: 40 mg P2O5/100 g",
+        "bbox": [
+          0.3229,
+          0.1313,
+          0.3342,
+          0.1385
+        ],
+        "verified": true
+      },
+      "flags": [
+        "converted_from_oxide:P2O5"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "m064",
+      "analyte": "P",
+      "pool": "stock",
+      "label": "P-soil stock",
+      "label_en": "Soil stock phosphorus",
+      "method": "PAL1: Gw NEN 5793",
+      "is_derived": false,
+      "value_raw": "17",
+      "qualifier": null,
+      "value": 17.0,
+      "unit_raw": "mg P/100 g",
+      "value_normalized": 170.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "P-soil stock: 17 mg P/100 g",
+        "bbox": [
+          0.3227,
+          0.1399,
+          0.3339,
+          0.147
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m065",
+      "analyte": "K",
+      "pool": "available",
+      "label": "K-plant available",
+      "label_en": "Plant-available potassium",
+      "method": "Em: CCL3",
+      "is_derived": false,
+      "value_raw": "157",
+      "qualifier": null,
+      "value": 157.0,
+      "unit_raw": "mg K/kg",
+      "value_normalized": 157.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "K-plant available: 157 mg K/kg",
+        "bbox": [
+          0.3227,
+          0.1484,
+          0.3395,
+          0.1556
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m066",
+      "analyte": "K",
+      "pool": "stock",
+      "label": "K-soil stock",
+      "label_en": "Soil stock potassium",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "4,0",
+      "qualifier": null,
+      "value": 4.0,
+      "unit_raw": "mmol+/kg",
+      "value_normalized": 0.4,
+      "unit_normalized": "cmol+/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "K-soil stock: 4,0 mmol+/kg",
+        "bbox": [
+          0.3227,
+          0.157,
+          0.3367,
+          0.1641
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m067",
+      "analyte": "Ca",
+      "pool": "available",
+      "label": "Ca-plant available",
+      "label_en": "Plant-available calcium",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "1,9",
+      "qualifier": null,
+      "value": 1.9,
+      "unit_raw": "mmol Ca/l",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "provenance": {
+        "page": 7,
+        "quote": "Ca-plant available: 1,9 mmol Ca/l",
+        "bbox": [
+          0.3227,
+          0.1655,
+          0.3367,
+          0.1727
+        ],
+        "verified": true
+      },
+      "flags": [
+        "unit_not_normalized"
+      ],
+      "status": "needs_review"
+    },
+    {
+      "id": "m068",
+      "analyte": "Ca",
+      "pool": "stock",
+      "label": "Ca-soil stock",
+      "label_en": "Soil stock calcium",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "242",
+      "qualifier": null,
+      "value": 242.0,
+      "unit_raw": "mmol+/kg",
+      "value_normalized": 24.2,
+      "unit_normalized": "cmol+/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Ca-soil stock: 242 mmol+/kg",
+        "bbox": [
+          0.3227,
+          0.1741,
+          0.3395,
+          0.1812
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m069",
+      "analyte": "Mg",
+      "pool": "available",
+      "label": "Mg-plant available",
+      "label_en": "Plant-available magnesium",
+      "method": "Em: CCL3",
+      "is_derived": false,
+      "value_raw": "427",
+      "qualifier": null,
+      "value": 427.0,
+      "unit_raw": "mg Mg/kg",
+      "value_normalized": 427.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Mg-plant available: 427 mg Mg/kg",
+        "bbox": [
+          0.3227,
+          0.1826,
+          0.3395,
+          0.1898
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m070",
+      "analyte": "Mg",
+      "pool": "stock",
+      "label": "Mg-soil stock",
+      "label_en": "Soil stock magnesium",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "29,4",
+      "qualifier": null,
+      "value": 29.4,
+      "unit_raw": "mmol+/kg",
+      "value_normalized": 2.94,
+      "unit_normalized": "cmol+/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Mg-soil stock: 29,4 mmol+/kg",
+        "bbox": [
+          0.3227,
+          0.1912,
+          0.3423,
+          0.1983
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m071",
+      "analyte": "Na",
+      "pool": "available",
+      "label": "Na-plant available",
+      "label_en": "Plant-available sodium",
+      "method": "Em: CCL3",
+      "is_derived": false,
+      "value_raw": "184",
+      "qualifier": null,
+      "value": 184.0,
+      "unit_raw": "mg Na/kg",
+      "value_normalized": 184.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Na-plant available: 184 mg Na/kg",
+        "bbox": [
+          0.3227,
+          0.1997,
+          0.3395,
+          0.2069
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m072",
+      "analyte": "Na",
+      "pool": "stock",
+      "label": "Na-soil stock",
+      "label_en": "Soil stock sodium",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "6,6",
+      "qualifier": null,
+      "value": 6.6,
+      "unit_raw": "mmol+/kg",
+      "value_normalized": 0.66,
+      "unit_normalized": "cmol+/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Na-soil stock: 6,6 mmol+/kg",
+        "bbox": [
+          0.3227,
+          0.2083,
+          0.3367,
+          0.2154
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m073",
+      "analyte": "Si",
+      "pool": "available",
+      "label": "Si-plant available",
+      "label_en": "Plant-available silicon (indicative value)",
+      "method": "Em: CCL3",
+      "is_derived": false,
+      "value_raw": "131210",
+      "qualifier": null,
+      "value": 131210.0,
+      "unit_raw": "µg Si/kg",
+      "value_normalized": 131.21,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Si-plant available: 131210 µg Si/kg",
+        "bbox": [
+          0.3227,
+          0.2168,
+          0.3563,
+          0.224
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m074",
+      "analyte": "Fe",
+      "pool": "available",
+      "label": "Fe-plant available",
+      "label_en": "Plant-available iron",
+      "method": "Em: CCL3",
+      "is_derived": false,
+      "value_raw": "4570",
+      "qualifier": null,
+      "value": 4570.0,
+      "unit_raw": "µg Fe/kg",
+      "value_normalized": 4.57,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Fe-plant available: 4570 µg Fe/kg",
+        "bbox": [
+          0.3227,
+          0.2254,
+          0.3451,
+          0.2325
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m075",
+      "analyte": "Zn",
+      "pool": "available",
+      "label": "Zn-plant available",
+      "label_en": "Plant-available zinc",
+      "method": "Em: CCL3",
+      "is_derived": false,
+      "value_raw": "< 100",
+      "qualifier": "<",
+      "value": 100.0,
+      "unit_raw": "µg Zn/kg",
+      "value_normalized": 0.1,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Zn-plant available: < 100 µg Zn/kg",
+        "bbox": [
+          0.3227,
+          0.2339,
+          0.3482,
+          0.2411
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m076",
+      "analyte": "Mn",
+      "pool": "available",
+      "label": "Mn-plant available",
+      "label_en": "Plant-available manganese",
+      "method": "Em: CCL3",
+      "is_derived": false,
+      "value_raw": "< 260",
+      "qualifier": "<",
+      "value": 260.0,
+      "unit_raw": "µg Mn/kg",
+      "value_normalized": 0.26,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Mn-plant available: < 260 µg Mn/kg",
+        "bbox": [
+          0.3227,
+          0.2425,
+          0.3482,
+          0.2496
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m077",
+      "analyte": "Cu",
+      "pool": "available",
+      "label": "Cu-plant available",
+      "label_en": "Plant-available copper",
+      "method": "Em: CCL3",
+      "is_derived": false,
+      "value_raw": "45",
+      "qualifier": null,
+      "value": 45.0,
+      "unit_raw": "µg Cu/kg",
+      "value_normalized": 0.045,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Cu-plant available: 45 µg Cu/kg",
+        "bbox": [
+          0.3227,
+          0.251,
+          0.3339,
+          0.2582
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m078",
+      "analyte": "Co",
+      "pool": "available",
+      "label": "Co-plant available",
+      "label_en": "Plant-available cobalt",
+      "method": "Em: CCL3",
+      "is_derived": false,
+      "value_raw": "5,5",
+      "qualifier": null,
+      "value": 5.5,
+      "unit_raw": "µg Co/kg",
+      "value_normalized": 0.0055,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Co-plant available: 5,5 µg Co/kg",
+        "bbox": [
+          0.3227,
+          0.2596,
+          0.3367,
+          0.2667
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m079",
+      "analyte": "B",
+      "pool": "available",
+      "label": "B-plant available",
+      "label_en": "Plant-available boron",
+      "method": "Em: CCL3",
+      "is_derived": false,
+      "value_raw": "1033",
+      "qualifier": null,
+      "value": 1033.0,
+      "unit_raw": "µg B/kg",
+      "value_normalized": 1.033,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "B-plant available: 1033 µg B/kg",
+        "bbox": [
+          0.3227,
+          0.2681,
+          0.3451,
+          0.2753
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m080",
+      "analyte": "Mo",
+      "pool": "available",
+      "label": "Mo-plant available",
+      "label_en": "Plant-available molybdenum",
+      "method": "Em: CCL3",
+      "is_derived": false,
+      "value_raw": "12",
+      "qualifier": null,
+      "value": 12.0,
+      "unit_raw": "µg Mo/kg",
+      "value_normalized": 0.012,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Mo-plant available: 12 µg Mo/kg",
+        "bbox": [
+          0.3227,
+          0.2767,
+          0.3339,
+          0.2838
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m081",
+      "analyte": "Se",
+      "pool": "available",
+      "label": "Se-plant available",
+      "label_en": "Plant-available selenium",
+      "method": "Em: CCL3",
+      "is_derived": false,
+      "value_raw": "4,9",
+      "qualifier": null,
+      "value": 4.9,
+      "unit_raw": "µg Se/kg",
+      "value_normalized": 0.0049,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Se-plant available: 4,9 µg Se/kg",
+        "bbox": [
+          0.3227,
+          0.2852,
+          0.3367,
+          0.2924
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m082",
+      "analyte": "ph",
+      "pool": "not_applicable",
+      "label": "Acidity (pH)",
+      "label_en": "Soil pH",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "6,8",
+      "qualifier": null,
+      "value": 6.8,
+      "unit_raw": "",
+      "value_normalized": 6.8,
+      "unit_normalized": "",
+      "provenance": {
+        "page": 7,
+        "quote": "Acidity (pH): 6,8",
+        "bbox": [
+          0.3227,
+          0.2938,
+          0.3367,
+          0.3009
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m083",
+      "analyte": "organic_carbon",
+      "pool": "not_applicable",
+      "label": "C-organic",
+      "label_en": "Organic carbon",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "1,03",
+      "qualifier": null,
+      "value": 1.03,
+      "unit_raw": "%",
+      "value_normalized": 1.03,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 7,
+        "quote": "C-organic: 1,03 %",
+        "bbox": [
+          0.3227,
+          0.3024,
+          0.3423,
+          0.3095
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m084",
+      "analyte": "organic_matter",
+      "pool": "not_applicable",
+      "label": "Organic matter",
+      "label_en": "Organic matter",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "2,6",
+      "qualifier": null,
+      "value": 2.6,
+      "unit_raw": "%",
+      "value_normalized": 2.6,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 7,
+        "quote": "Organic matter: 2,6 %",
+        "bbox": [
+          0.3227,
+          0.3109,
+          0.3367,
+          0.318
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m085",
+      "analyte": "inorganic_carbon",
+      "pool": "not_applicable",
+      "label": "C-inorganic",
+      "label_en": "Inorganic carbon",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "0,45",
+      "qualifier": null,
+      "value": 0.45,
+      "unit_raw": "%",
+      "value_normalized": 0.45,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 7,
+        "quote": "C-inorganic: 0,45 %",
+        "bbox": [
+          0.3227,
+          0.3195,
+          0.3423,
+          0.3266
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m086",
+      "analyte": "carbonate_total",
+      "pool": "not_applicable",
+      "label": "Carbonate lime",
+      "label_en": "Carbonate lime",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "3,7",
+      "qualifier": null,
+      "value": 3.7,
+      "unit_raw": "%",
+      "value_normalized": 3.7,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 7,
+        "quote": "Carbonate lime: 3,7 %",
+        "bbox": [
+          0.3227,
+          0.328,
+          0.3367,
+          0.3351
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m087",
+      "analyte": "clay",
+      "pool": "not_applicable",
+      "label": "Clay (<2 µm)",
+      "label_en": "Clay",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "30",
+      "qualifier": null,
+      "value": 30.0,
+      "unit_raw": "%",
+      "value_normalized": 30.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 7,
+        "quote": "Clay (<2 µm): 30 %",
+        "bbox": [
+          0.3227,
+          0.3366,
+          0.3339,
+          0.3437
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m088",
+      "analyte": "silt",
+      "pool": "not_applicable",
+      "label": "Silt (2-50 µm)",
+      "label_en": "Silt",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "53",
+      "qualifier": null,
+      "value": 53.0,
+      "unit_raw": "%",
+      "value_normalized": 53.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 7,
+        "quote": "Silt (2-50 µm): 53 %",
+        "bbox": [
+          0.3227,
+          0.3451,
+          0.3339,
+          0.3522
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m089",
+      "analyte": "sand",
+      "pool": "not_applicable",
+      "label": "Sand (>50 µm)",
+      "label_en": "Sand",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "11",
+      "qualifier": null,
+      "value": 11.0,
+      "unit_raw": "%",
+      "value_normalized": 11.0,
+      "unit_normalized": "%",
+      "provenance": {
+        "page": 7,
+        "quote": "Sand (>50 µm): 11 %",
+        "bbox": [
+          0.3227,
+          0.3537,
+          0.3339,
+          0.3608
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m090",
+      "analyte": "cec",
+      "pool": "not_applicable",
+      "label": "Cation Exchange Cap.(CEC)",
+      "label_en": "Cation exchange capacity",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "263",
+      "qualifier": null,
+      "value": 263.0,
+      "unit_raw": "mmol+/kg",
+      "value_normalized": 26.3,
+      "unit_normalized": "cmol+/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Cation Exchange Cap.(CEC): 263 mmol+/kg",
+        "bbox": [
+          0.3227,
+          0.3622,
+          0.3395,
+          0.3693
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m091",
+      "analyte": "microbial_biomass",
+      "pool": "not_applicable",
+      "label": "Microbial biomass",
+      "label_en": "Microbial biomass",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "586",
+      "qualifier": null,
+      "value": 586.0,
+      "unit_raw": "mg C/kg",
+      "value_normalized": 586.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Microbial biomass: 586 mg C/kg",
+        "bbox": [
+          0.3227,
+          0.3708,
+          0.3395,
+          0.3779
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m092",
+      "analyte": "microbial_activity",
+      "pool": "not_applicable",
+      "label": "Microbial activity",
+      "label_en": "Microbial activity",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "< 1",
+      "qualifier": "<",
+      "value": 1.0,
+      "unit_raw": "mg N/kg",
+      "value_normalized": 1.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Microbial activity: < 1 mg N/kg",
+        "bbox": [
+          0.3227,
+          0.3793,
+          0.337,
+          0.3864
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m093",
+      "analyte": "fungal_biomass",
+      "pool": "not_applicable",
+      "label": "Fungal biomass",
+      "label_en": "Fungal biomass",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "165",
+      "qualifier": null,
+      "value": 165.0,
+      "unit_raw": "mg C/kg",
+      "value_normalized": 165.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Fungal biomass: 165 mg C/kg",
+        "bbox": [
+          0.3227,
+          0.3879,
+          0.3395,
+          0.395
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m094",
+      "analyte": "bacterial_biomass",
+      "pool": "not_applicable",
+      "label": "Bacterial biomass",
+      "label_en": "Bacterial biomass",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "213",
+      "qualifier": null,
+      "value": 213.0,
+      "unit_raw": "mg C/kg",
+      "value_normalized": 213.0,
+      "unit_normalized": "mg/kg",
+      "provenance": {
+        "page": 7,
+        "quote": "Bacterial biomass: 213 mg C/kg",
+        "bbox": [
+          0.3227,
+          0.3964,
+          0.3395,
+          0.4035
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    },
+    {
+      "id": "m095",
+      "analyte": "bulk_density",
+      "pool": "not_applicable",
+      "label": "Bulk density",
+      "label_en": "Bulk density",
+      "method": "Em: NIRS",
+      "is_derived": false,
+      "value_raw": "1439",
+      "qualifier": null,
+      "value": 1439.0,
+      "unit_raw": "kg/m3",
+      "value_normalized": 1439.0,
+      "unit_normalized": "kg/m3",
+      "provenance": {
+        "page": 7,
+        "quote": "Bulk density: 1439 kg/m3",
+        "bbox": [
+          0.3229,
+          0.405,
+          0.3455,
+          0.4121
+        ],
+        "verified": true
+      },
+      "flags": [],
+      "status": "accepted"
+    }
+  ],
+  "lab_targets": [
+    {
+      "measurement_id": "m001",
+      "analyte": "N",
+      "label": "Total N stock",
+      "target_text": "1200 - 1800",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m002",
+      "analyte": "c_n_ratio",
+      "label": "C/N ratio",
+      "target_text": "13 - 17",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m003",
+      "analyte": "n_supplying_capacity",
+      "label": "N-supplying capacity",
+      "target_text": "95 - 145",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m004",
+      "analyte": "S",
+      "label": "S-plant available",
+      "target_text": "20 - 30",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m004",
+      "analyte": "S",
+      "label": "Total S stock",
+      "target_text": "260 - 485",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m006",
+      "analyte": "c_s_ratio",
+      "label": "C/S ratio",
+      "target_text": "50 - 75",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m007",
+      "analyte": "s_supplying_capacity",
+      "label": "S-supplying capacity",
+      "target_text": "20 - 30",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m008",
+      "analyte": "P",
+      "label": "P-plant available",
+      "target_text": "2,6 - 4,3",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m008",
+      "analyte": "P",
+      "label": "P-soil stock",
+      "target_text": "220 - 285",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m010",
+      "analyte": "K",
+      "label": "K-plant available",
+      "target_text": "100 - 160",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m010",
+      "analyte": "K",
+      "label": "K-soil stock",
+      "target_text": "565 - 940",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m012",
+      "analyte": "Ca",
+      "label": "Ca-plant available",
+      "target_text": "105 - 240",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m012",
+      "analyte": "Ca",
+      "label": "Ca-soil stock",
+      "target_text": "5740 - 7305",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m014",
+      "analyte": "Mg",
+      "label": "Mg-plant available",
+      "target_text": "100 - 160",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m014",
+      "analyte": "Mg",
+      "label": "Mg-soil stock",
+      "target_text": "260 - 435",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m016",
+      "analyte": "Na",
+      "label": "Na-plant available",
+      "target_text": "22 - 43",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m016",
+      "analyte": "Na",
+      "label": "Na-soil stock",
+      "target_text": "24 - 43",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m018",
+      "analyte": "Si",
+      "label": "Si-plant available",
+      "target_text": "8630 - 37410",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m019",
+      "analyte": "Fe",
+      "label": "Fe-plant available",
+      "target_text": "3600 - 6480",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m020",
+      "analyte": "Zn",
+      "label": "Zn-plant available",
+      "target_text": "720 - 1080",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m021",
+      "analyte": "Mn",
+      "label": "Mn-plant available",
+      "target_text": "1440 - 1870",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m022",
+      "analyte": "Cu",
+      "label": "Cu-plant available",
+      "target_text": "60 - 95",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m023",
+      "analyte": "Co",
+      "label": "Co-plant available",
+      "target_text": "5 - 10",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m024",
+      "analyte": "B",
+      "label": "B-plant available",
+      "target_text": "230 - 315",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m025",
+      "analyte": "Mo",
+      "label": "Mo-plant available",
+      "target_text": "140 - 7200",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m026",
+      "analyte": "Se",
+      "label": "Se-plant available",
+      "target_text": "5,0 - 6,5",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m027",
+      "analyte": "ph",
+      "label": "Acidity (pH)",
+      "target_text": "> 6,4",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m030",
+      "analyte": "soc_som_ratio",
+      "label": "SOC/SOM ratio",
+      "target_text": "0,45 - 0,55",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m031",
+      "analyte": "carbonate_total",
+      "label": "Carbonate lime",
+      "target_text": "2,0 - 3,0",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m036",
+      "analyte": "cec",
+      "label": "Cation Exch. Cap.(CEC)",
+      "target_text": "> 224",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m037",
+      "analyte": "base_saturation",
+      "label": "CEC-saturation",
+      "target_text": "> 95",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m038",
+      "analyte": "sat_Ca",
+      "label": "Ca-saturation",
+      "target_text": "80 - 90",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m039",
+      "analyte": "sat_Mg",
+      "label": "Mg-saturation",
+      "target_text": "6,0 - 10",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m040",
+      "analyte": "sat_K",
+      "label": "K-saturation",
+      "target_text": "2,0 - 4,0",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m041",
+      "analyte": "sat_Na",
+      "label": "Na-saturation",
+      "target_text": "1,0 - 1,5",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m042",
+      "analyte": "sat_H",
+      "label": "H-saturation",
+      "target_text": "< 1,0",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m043",
+      "analyte": "sat_Al",
+      "label": "Al-saturation",
+      "target_text": "< 1,0",
+      "rating": "",
+      "page": 1
+    },
+    {
+      "measurement_id": "m044",
+      "analyte": "other",
+      "label": "Soil crumbling",
+      "target_text": "6,0 - 8,0",
+      "rating": "",
+      "page": 2
+    },
+    {
+      "measurement_id": "m045",
+      "analyte": "soil_slaking",
+      "label": "Soil slaking",
+      "target_text": "6,0 - 8,0",
+      "rating": "",
+      "page": 2
+    },
+    {
+      "measurement_id": "m046",
+      "analyte": "wind_erosion_risk",
+      "label": "Risk of wind erosion",
+      "target_text": "6,0 - 8,0",
+      "rating": "",
+      "page": 2
+    },
+    {
+      "measurement_id": "m048",
+      "analyte": "microbial_biomass",
+      "label": "Microbial biomass",
+      "target_text": "130 - 390",
+      "rating": "",
+      "page": 2
+    },
+    {
+      "measurement_id": "m049",
+      "analyte": "microbial_activity",
+      "label": "Microbial activity",
+      "target_text": "18 - 31",
+      "rating": "",
+      "page": 2
+    },
+    {
+      "measurement_id": "m050",
+      "analyte": "fungal_bacterial_ratio",
+      "label": "Fungal/bacterial ratio",
+      "target_text": "0,6 - 0,9",
+      "rating": "",
+      "page": 2
+    },
+    {
+      "measurement_id": "m051",
+      "analyte": "p_supplying_capacity",
+      "label": "P-supplying capacity",
+      "target_text": "17 - 27",
+      "rating": "",
+      "page": 4
+    }
+  ],
+  "advice": [
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Phosphate (P2O5)",
+      "crop": "",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Soil-based recommendation for the coming 4 years: phosphate (P2O5) 0 kg/ha",
+      "page": 2
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Potassium (K2O)",
+      "crop": "",
+      "amount": "230",
+      "unit": "kg/ha",
+      "text": "Soil-based recommendation for the coming 4 years: potassium (K2O) 230 kg/ha",
+      "page": 2
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Calcium (CaO)",
+      "crop": "",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Soil-based recommendation for the coming 4 years: calcium (CaO) 0 kg/ha",
+      "page": 2
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Magnesium (MgO)",
+      "crop": "",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Soil-based recommendation for the coming 4 years: magnesium (MgO) 0 kg/ha",
+      "page": 2
+    },
+    {
+      "kind": "lime",
+      "nutrient": "Lime (nw)",
+      "crop": "",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Soil-based lime recommendation 0 kg/ha, based on an optimal pH of 6,7",
+      "page": 2
+    },
+    {
+      "kind": "other",
+      "nutrient": "Effective OM",
+      "crop": "",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Soil-based recommendation for effective organic matter 0 kg/ha for the coming 4 years",
+      "page": 2
+    },
+    {
+      "kind": "management",
+      "nutrient": "",
+      "crop": "",
+      "amount": "",
+      "unit": "",
+      "text": "When recommendations are high, split the amount during the 4 years, for instance half the amount biennially",
+      "page": 2
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Nitrogen (N)",
+      "crop": "Apple (Golden Delicious)",
+      "amount": "72",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Nitrogen (N)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Nitrogen (N)",
+      "crop": "Cherries (Sweet)",
+      "amount": "72",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Nitrogen (N)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Nitrogen (N)",
+      "crop": "Walnut",
+      "amount": "176",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Nitrogen (N)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Sulphate (SO3)",
+      "crop": "Apple (Golden Delicious)",
+      "amount": "5",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Sulphate (SO3)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Sulphate (SO3)",
+      "crop": "Cherries (Sweet)",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Sulphate (SO3)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Sulphate (SO3)",
+      "crop": "Walnut",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Sulphate (SO3)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Phosphate (P2O5)",
+      "crop": "Apple (Golden Delicious)",
+      "amount": "10",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Phosphate (P2O5)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Phosphate (P2O5)",
+      "crop": "Cherries (Sweet)",
+      "amount": "15",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Phosphate (P2O5)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Phosphate (P2O5)",
+      "crop": "Walnut",
+      "amount": "15",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Phosphate (P2O5)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Potassium (K2O)",
+      "crop": "Apple (Golden Delicious)",
+      "amount": "35",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Potassium (K2O)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Potassium (K2O)",
+      "crop": "Cherries (Sweet)",
+      "amount": "35",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Potassium (K2O)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Potassium (K2O)",
+      "crop": "Walnut",
+      "amount": "30",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Potassium (K2O)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Calcium (CaO)",
+      "crop": "Apple (Golden Delicious)",
+      "amount": "75",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Calcium (CaO)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Calcium (CaO)",
+      "crop": "Cherries (Sweet)",
+      "amount": "40",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Calcium (CaO)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Calcium (CaO)",
+      "crop": "Walnut",
+      "amount": "5",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Calcium (CaO)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Magnesium (MgO)",
+      "crop": "Apple (Golden Delicious)",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Magnesium (MgO)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Magnesium (MgO)",
+      "crop": "Cherries (Sweet)",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Magnesium (MgO)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Magnesium (MgO)",
+      "crop": "Walnut",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Magnesium (MgO)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Zinc (Zn)",
+      "crop": "Apple (Golden Delicious)",
+      "amount": "0,5",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Zinc (Zn)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Zinc (Zn)",
+      "crop": "Cherries (Sweet)",
+      "amount": "0,5",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Zinc (Zn)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Zinc (Zn)",
+      "crop": "Walnut",
+      "amount": "0,5",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Zinc (Zn)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Manganese (Mn)",
+      "crop": "",
+      "amount": "",
+      "unit": "",
+      "text": "Crop-based recommendation Manganese (Mn): See the explanation",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Copper (Cu)",
+      "crop": "Apple (Golden Delicious)",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Copper (Cu)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Copper (Cu)",
+      "crop": "Cherries (Sweet)",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Copper (Cu)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Copper (Cu)",
+      "crop": "Walnut",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Copper (Cu)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Boron (B)",
+      "crop": "Apple (Golden Delicious)",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Boron (B)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Boron (B)",
+      "crop": "Cherries (Sweet)",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Boron (B)",
+      "page": 3
+    },
+    {
+      "kind": "fertilizer_rate",
+      "nutrient": "Boron (B)",
+      "crop": "Walnut",
+      "amount": "0",
+      "unit": "kg/ha",
+      "text": "Annual crop-based recommendation Boron (B)",
+      "page": 3
+    },
+    {
+      "kind": "management",
+      "nutrient": "",
+      "crop": "Apple",
+      "amount": "40,0",
+      "unit": "",
+      "text": "Assumed yield used for crop-based recommendations: Apple 40,0; adjust fertilization if yield differs",
+      "page": 4
+    },
+    {
+      "kind": "management",
+      "nutrient": "",
+      "crop": "Cherries",
+      "amount": "15,0",
+      "unit": "",
+      "text": "Assumed yield used for crop-based recommendations: Cherries 15,0; adjust fertilization if yield differs",
+      "page": 4
+    },
+    {
+      "kind": "management",
+      "nutrient": "",
+      "crop": "Walnut",
+      "amount": "2,0",
+      "unit": "",
+      "text": "Assumed yield used for crop-based recommendations: Walnut 2,0; adjust fertilization if yield differs",
+      "page": 4
+    },
+    {
+      "kind": "interpretation",
+      "nutrient": "Sulphur",
+      "crop": "",
+      "amount": "",
+      "unit": "",
+      "text": "Sulphur is released slowly under cold conditions; fertilise with S for many early crops even if soil content is good or high",
+      "page": 4
+    },
+    {
+      "kind": "interpretation",
+      "nutrient": "Phosphate",
+      "crop": "",
+      "amount": "",
+      "unit": "",
+      "text": "P-supplying capacity is 15, target range 17 - 27; low P-buffering means plant-available P will decrease during the growing season",
+      "page": 4
+    },
+    {
+      "kind": "interpretation",
+      "nutrient": "Calcium",
+      "crop": "",
+      "amount": "",
+      "unit": "",
+      "text": "Fertilization with calcium may benefit the soil structure",
+      "page": 4
+    },
+    {
+      "kind": "management",
+      "nutrient": "Manganese",
+      "crop": "",
+      "amount": "",
+      "unit": "",
+      "text": "Manganese deficiency is to be expected; during periods of rapid growth apply foliar fertilizers containing manganese",
+      "page": 4
+    },
+    {
+      "kind": "management",
+      "nutrient": "Nitrogen",
+      "crop": "",
+      "amount": "",
+      "unit": "",
+      "text": "N recommendation is an annual dose; split into several applications and use in-season SoilCheck mineral N test if possible",
+      "page": 4
+    },
+    {
+      "kind": "interpretation",
+      "nutrient": "",
+      "crop": "",
+      "amount": "",
+      "unit": "",
+      "text": "Soil life: microbial biomass, microbial activity and fungal/bacterial ratio are assessed; targets are based on organic matter content",
+      "page": 4
+    },
+    {
+      "kind": "management",
+      "nutrient": "Effective organic matter",
+      "crop": "",
+      "amount": "1440",
+      "unit": "kg effective OM/ha",
+      "text": "For increasing soil organic matter content by 0.1%: 1440 kg effective organic matter per hectare is needed",
+      "page": 5
+    },
+    {
+      "kind": "management",
+      "nutrient": "Organic matter",
+      "crop": "",
+      "amount": "1250",
+      "unit": "",
+      "text": "Average yearly input of effective organic matter from crop residues is 1250",
+      "page": 5
+    },
+    {
+      "kind": "management",
+      "nutrient": "Water",
+      "crop": "",
+      "amount": "11",
+      "unit": "mm",
+      "text": "Start irrigation when moisture content is at 26,0 % (irrigation point); irrigate 11 mm",
+      "page": 6
+    },
+    {
+      "kind": "interpretation",
+      "nutrient": "",
+      "crop": "",
+      "amount": "",
+      "unit": "",
+      "text": "Soil crumbling is not optimal; measures to improve crumbling are diverse. Chance of soil slaking is small",
+      "page": 6
+    }
+  ],
+  "warnings": [],
+  "run": {
+    "model": "claude-haiku-5-5",
+    "method": "vision+text",
+    "prompt_version": "v1",
+    "input_tokens": 38907,
+    "output_tokens": 21380,
+    "seconds": 70.3
+  }
+}

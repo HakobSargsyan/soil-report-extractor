@@ -1,0 +1,28 @@
+{
+  "report": "reports/public/PennState-sample-tree-fruit.pdf",
+  "source": "https://agsci.psu.edu/aasl/soil-testing/fertility/handbooks/tree-fruits/forms/sample-soil-test-report-for-tree-fruits",
+  "notes": [
+    "Page 1 'Soil nutrient levels' are Mehlich-3 results expressed as oxides in lb/A; the lab results table repeats them in other units.",
+    "Recommendations (Limestone NONE, P2O5 100 lb/A, K2O 80 lb/A) and Messages are advice, not measurements.",
+    "Optional tests (organic matter, nitrate-N, soluble salts) are empty and must not be extracted.",
+    "Page 2 is lime/fertilizer guidance text only."
+  ],
+  "columns": ["page", "label", "analyte", "pool", "value", "unit"],
+  "measurements": [
+    [1, "Soil pH", "ph", "not_applicable", "7.0", ""],
+    [1, "Phosphate (P2O5)", "P", "available", "160", "lb P2O5/A"],
+    [1, "Potash (K2O)", "K", "available", "240", "lb K2O/A"],
+    [1, "Magnesium (MgO)", "Mg", "available", "332", "lb MgO/A"],
+    [1, "Calcium (CaO)", "Ca", "available", "4448", "lb CaO/A"],
+    [1, "pH", "ph", "not_applicable", "7.0", ""],
+    [1, "P lb/A", "P", "available", "70", "lb/A"],
+    [1, "Acidity", "acidity", "exchangeable", "0.0", "meq/100g"],
+    [1, "K", "K", "exchangeable", "0.3", "meq/100g"],
+    [1, "Mg", "Mg", "exchangeable", "0.8", "meq/100g"],
+    [1, "Ca", "Ca", "exchangeable", "8.0", "meq/100g"],
+    [1, "CEC", "cec", "not_applicable", "9.1", "meq/100g"],
+    [1, "% Saturation K", "sat_K", "not_applicable", "2.8", "%"],
+    [1, "% Saturation Mg", "sat_Mg", "not_applicable", "9.2", "%"],
+    [1, "% Saturation Ca", "sat_Ca", "not_applicable", "88.0", "%"]
+  ]
+}
